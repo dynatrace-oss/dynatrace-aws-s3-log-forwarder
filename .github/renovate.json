@@ -17,6 +17,13 @@
         "public.ecr.aws/lambda/python"
       ],
       "allowedVersions": "<4"
+    },
+    {
+      "description": "One PR per repository for all non-major updates",
+      "matchPackageNames": ["*"],
+      "matchUpdateTypes": ["minor", "patch", "digest", "pin", "pinDigest"],
+      "groupName": "Non-major dependencies",
+      "commitMessageTopic": "{{{groupName}}}"
     }
   ],
   "customManagers": [
